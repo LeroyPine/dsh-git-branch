@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Git branch",
+    "description": "Shows the Git branch of the current session's working directory in the composer toolbar. Hidden when the directory is not a Git repository; detached HEAD shows the short commit hash."
+  }
+}

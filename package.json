@@ -1,0 +1,27 @@
+{
+  "name": "@local/dsh-git-branch",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Shows the Git branch of the current session workspace in the composer toolbar.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LeroyPine/dsh-git-branch.git"
+  },
+  "homepage": "https://github.com/LeroyPine/dsh-git-branch#readme",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "client.js", "cordis.patch.yml", "README.md", "locale/*.json", "icon.svg"],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-conversation"]
+    }
+  }
+}
