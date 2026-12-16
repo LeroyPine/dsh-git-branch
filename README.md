@@ -29,4 +29,4 @@ No build step is required. The bundle is installed by link, so edits to the dire
 
 ## License
 
-No license has been added yet.
+[MIT](LICENSE)
